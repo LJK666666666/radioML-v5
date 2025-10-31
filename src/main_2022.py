@@ -868,7 +868,9 @@ Examples:
                         required=True,
                         help='Model architectures to use (select multiple)')
 
-    parser.add_argument('--dataset_path', type=str, default='../data/RML22.01A',
+    # parser.add_argument('--dataset_path', type=str, default='../data/RML22.01A',
+    #                     help='Path to the RML22.01A dataset')
+    parser.add_argument('--dataset_path', type=str, default='../data/RML22',
                         help='Path to the RML22.01A dataset')
 
     parser.add_argument('--output_dir', type=str, default='../output_2022',

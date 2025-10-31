@@ -170,7 +170,8 @@ def prepare_data_by_snr_stratified_2022(dataset_path, augment_data=False, denois
                 from gpr import apply_gpr_denoising
                 X_all = apply_gpr_denoising(X_combined, y_combined, snr_combined, mods)
             elif denoising_method == 'efficient_gpr_per_sample':
-                from efficient_gpr_per_sample_2022 import apply_efficient_gpr_denoising_per_sample
+                # from efficient_gpr_per_sample_2022 import apply_efficient_gpr_denoising_per_sample
+                from efficient_gpr_per_sample import apply_efficient_gpr_denoising_per_sample
                 X_all = apply_efficient_gpr_denoising_per_sample(X_combined, y_combined, snr_combined, mods)
             elif denoising_method == 'sliding_window_gpr':
                 from efficient_gpr_sliding_window import apply_sliding_window_gpr_denoising_per_sample
